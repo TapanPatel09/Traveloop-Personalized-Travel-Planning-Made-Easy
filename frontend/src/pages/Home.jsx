@@ -55,11 +55,11 @@ const Home = () => {
           {/* Heading */}
           <h1 className="text-5xl sm:text-6xl md:text-8xl font-black text-white leading-[1.1] tracking-tight mb-6">
             Your next trip,<br />
-            <span className="text-primary">planned beautifully.</span>
+            <span className="text-white">planned beautifully.</span>
           </h1>
 
           {/* Subtitle */}
-          <p className="text-lg sm:text-xl text-white/80 font-medium max-w-2xl leading-relaxed mb-10">
+          <p className="text-lg sm:text-xl text-white font-medium max-w-2xl leading-relaxed mb-10">
             From the first idea to the last postcard — itineraries, budgets, packing and journals in one calm place.
           </p>
 
